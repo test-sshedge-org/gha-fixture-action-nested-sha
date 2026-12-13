@@ -19,6 +19,6 @@ on:
 permissions: {}
 jobs:
   call-leaf:
-    uses: test-sshedge-org/test-sha-reusable-source/.github/workflows/cond-reusable-step.yml@261224c748b7acfdd86d47f16d07d2954bbb4df7
+    uses: test-sshedge-org/test-sha-reusable-source/.github/workflows/cond-reusable-step.yml@8085a0d77b37d0fee7200b5dc1381d1de2d58fc4
     with:
       run_guarded: ${{ inputs.run_guarded }}
