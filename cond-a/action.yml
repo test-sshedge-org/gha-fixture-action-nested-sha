@@ -1,0 +1,23 @@
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#    https://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+name: C01 - Pinned composite wrapper
+description: Pass the guard input to a SHA-pinned child composite
+inputs:
+  run_guarded:
+    description: Run the guarded step
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: test-sshedge-org/gha-fixture-action-nested-sha/cond-b@0d1884e486330b060224cfbb6fe2f002acbc7736
+      with:
+        run_guarded: ${{ inputs.run_guarded }}
